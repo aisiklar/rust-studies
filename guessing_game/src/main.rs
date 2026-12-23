@@ -11,11 +11,11 @@ fn main() {
         println!("Please input your guess.");
 
         let int1: u32 = 234;
-        let int2:u32 = 45;
-        let div  = int1/int2;
+        let int2: u32 = 45;
+        let div = int1 / int2;
         let fl1: f32 = 234.0;
-        let fl2:f32 = 45.0;
-        let divfl :f32 = fl1/fl2;
+        let fl2: f32 = 45.0;
+        let divfl: f32 = fl1 / fl2;
 
         println!("div: {div}\n ");
         println!("divfl: {divfl}\n ");
